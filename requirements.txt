@@ -6,6 +6,7 @@ pandas
 Pillow
 torch
 torchvision
-timm
+torchxrayvision
+scikit-image
 grad-cam
 opencv-python-headless
