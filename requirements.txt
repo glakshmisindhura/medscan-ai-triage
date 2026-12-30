@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+pydicom
+numpy
+pandas
+Pillow
+torch
+torchvision
+timm
+grad-cam
+opencv-python-headless
